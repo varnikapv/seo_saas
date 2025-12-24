@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  background-color: black;
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+}
+body {
+  line-height: 1.4;
+  font-feature-settings: "cv11", "ss01";
+}
