@@ -1,31 +1,59 @@
 import { Calendar, CircleDot } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 const Hero = () => {
     return (
         <div className="bg-radial from-[#602A9A] to-black pt-50 text-center ">
-            <div className="bg-black/80 gap-3 max-w-max mx-auto border border-white/10 
-             rounded-full flex items-center justify-center px-3 py-2">
+            {/* Badge with fade-in animation */}
+            <motion.div
+                initial={{ opacity: 0, y: -20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease: "easeOut" }}
+                className="bg-black/80 gap-3 max-w-max mx-auto border border-white/10 
+             rounded-full flex items-center justify-center px-3 py-2"
+            >
                 <div className="text-xs font-medium px-2 py-1 rounded-full bg-[#9855FF]">
                     NEW
                 </div>
                 <h4 className="text-[#9855FF]">Latest integration just arrived</h4>
-            </div>
-            <h1 className="text-8xl font-semibold items-center text-center ">
-                Boost your <br></br> <span className="bg-gradient-to-b from-white to-[#B372CF] bg-clip-text text-transparent">rankings with AI.</span></h1>
-            <div className=" ">
-                <h2 className="text-2xl items-center p-8 text-center tracking-wide">Elevate your site’s visibility effortlessly
-                    with AI, where <br></br> smart technology meets user-friendly SEO tools.</h2>
-            </div>
+            </motion.div>
 
-            <div className="max-w-max mx-auto border border-white/10 rounded-xl bg-white/1 p-2 cursor-pointer ">
+            {/* Main heading with staggered animation */}
+            <motion.h1
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+                className="text-8xl font-semibold items-center text-center "
+            >
+                Boost your <br></br> <span className="bg-gradient-to-b from-white to-[#B372CF] bg-clip-text text-transparent">rankings with AI.</span>
+            </motion.h1>
+
+            {/* Subtitle with fade-in */}
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
+                className=" "
+            >
+                <h2 className="text-2xl items-center p-8 text-center tracking-wide">Elevate your site's visibility effortlessly
+                    with AI, where <br></br> smart technology meets user-friendly SEO tools.</h2>
+            </motion.div>
+
+            {/* CTA Button with fade-in and slight scale */}
+            <motion.div
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.6, delay: 0.6, ease: "easeOut" }}
+                className="max-w-max mx-auto border border-white/10 rounded-xl bg-white/1 p-2 cursor-pointer "
+            >
                 <button className="border border-white/10 
              rounded-xl bg-white text-black text-[16px] font-semibold cursor-pointer p-4">Start for free</button>
-            </div>
+            </motion.div>
             {/* <div>
                 <img src="./hero.png" alt="hero image" />
             </div> */}
             {/* ============ OUTER CONTAINER (ENTIRE LAYER) ============ */}
-            {/* ============ OUTER CONTAINER (ENTIRE LAYER) ============ */}
+
             <div
                 className="
     relative
